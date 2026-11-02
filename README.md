@@ -1,7 +1,11 @@
-updated: 10.30.26
+
+**Last Updated:** November 2, 2026
+
 ## 🎫 Featured IT Support Incidents
 
-This repository documents hands-on IT support scenarios performed in a virtualized hybrid Microsoft enterprise environment. Exercises cover identity management, endpoint administration, network troubleshooting, Microsoft 365, and PowerShell automation.
+This repository documents 50 hands-on, simulated IT support scenarios performed in a virtualized hybrid Microsoft enterprise homelab.
+
+Exercises cover Active Directory, Microsoft Entra ID, endpoint administration, network troubleshooting, Windows file sharing, Microsoft 365, and PowerShell automation.
 
 The following incidents highlight representative troubleshooting and administrative skills developed throughout the project.
 
@@ -13,6 +17,7 @@ The following incidents highlight representative troubleshooting and administrat
 | [INC-041](INC-041.md) | AD Account Expiration & Monitoring | AD DS, PowerShell, account lifecycle |
 | [INC-042](INC-042.md) | Entra Security Group Restoration | Entra ID, group management, access recovery |
 | [INC-043](INC-043.md) | Hybrid Identity Delta Synchronization | Entra Connect, ADSync PowerShell, synchronization troubleshooting |
+| [INC-050](INC-050.md) | New Employee Provisioning: AD to Entra ID | AD DS, security groups, UPN configuration, hybrid synchronization, identity verification |
 
 ### 🌐 Networking & Connectivity
 
@@ -20,6 +25,7 @@ The following incidents highlight representative troubleshooting and administrat
 |---|---|---|
 | [INC-029](INC-029.md) | DHCP/APIPA Connectivity Failure | DHCP, TCP/IP, `ipconfig`, network diagnosis |
 | [INC-031](INC-031.md) | DNS Resolution Troubleshooting | DNS, PowerShell, `nslookup`, client configuration |
+| [INC-045](INC-045.md) | Network Adapter Connectivity Failure | Network adapter diagnostics, PowerShell, connectivity restoration, `ping` |
 
 ### 🖥️ Endpoint & Device Support
 
@@ -28,6 +34,15 @@ The following incidents highlight representative troubleshooting and administrat
 | [INC-027](INC-027.md) | 7-Zip Application Deployment | Software deployment, application packaging, endpoint administration |
 | [INC-039](INC-039.md) | Windows Print Spooler Troubleshooting | Windows Services, printer diagnostics |
 | [INC-040](INC-040.md) | Network Printer IP Misconfiguration | TCP/IP, printer connectivity, endpoint support |
+
+### 📁 Windows File Services & Permissions
+
+| Incident | Scenario | Skills Demonstrated |
+|---|---|---|
+| [INC-046](INC-046.md) | SMB Department Share Provisioning | Windows file sharing, SMB, share permissions, remote access verification |
+| [INC-047](INC-047.md) | SMB Access Denied & Permission Troubleshooting | NTFS permissions, SMB access control, AD security groups, permission troubleshooting |
+
+> **Troubleshooting Note:** INC-047 documents a partial resolution. Access was restored through direct user permissions, while the underlying group-based access issue remained unresolved. The incident includes the investigation, workaround, and verification limitations.
 
 ### ⚙️ Automation & Administration
 
@@ -48,11 +63,24 @@ Additional scenarios cover:
 - **Microsoft Intune:** Device enrollment, compliance policies, configuration profiles, and application deployment.
 - **Microsoft 365:** Exchange Online, OneDrive permissions, SharePoint, and user administration.
 - **Windows Support:** Event Viewer, Windows Search, services, application troubleshooting, and printer management.
-- **Networking:** DNS, DHCP, APIPA, default gateways, Windows Firewall, and connectivity diagnostics.
+- **Windows File Services:** SMB share provisioning, NTFS permissions, security group access, and file-sharing troubleshooting.
+- **Networking:** DNS, DHCP, APIPA, default gateways, Windows Firewall, network adapters, and connectivity diagnostics.
 - **Automation:** PowerShell, Microsoft Graph, user provisioning, and administrative scripting.
 
-**Project Status:** Active Development — V2 (October 2026)
+### 📈 Project Progress
 
-**Current Milestone:** 48 documented simulated IT support incidents, working toward 50.
+**Project Status:** Homelab V2 — Completed (November 2026)
 
-> **Lab Disclaimer:** All incidents are simulated exercises performed in a controlled homelab environment and do not represent production support tickets.
+**Milestone:** 50 simulated IT support incidents covering identity management, endpoint support, networking, file services, and hybrid Microsoft administration.
+
+**Next Phase — V3:**
+
+- Develop more complex, end-to-end troubleshooting scenarios.
+- Expand Windows Server, Active Directory, and networking administration.
+- Practice complete employee onboarding and offboarding workflows.
+- Improve PowerShell scripting independence and error handling.
+- Expand Microsoft Entra ID, Intune, and Microsoft 365 administration.
+- Integrate Ubuntu Server and additional self-hosted services.
+- Improve technical documentation, architecture diagrams, and reproducible lab procedures.
+
+> **Lab Disclaimer:** All incidents are simulated exercises performed in a controlled homelab environment and do not represent production support tickets. Some scenarios document partial resolutions or deliberately limited verification.
