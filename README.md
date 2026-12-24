@@ -1,6 +1,8 @@
 
 **Last Updated:** November 2, 2026
-focusing on ubuntu server as of December, hosting gaming server with friends + updating documentation early January (12.24.26)
+
+
+**focusing on ubuntu server as of December, hosting gaming server with friends + updating documentation early January (12.24.26)**
 
 ## 🎫 Featured IT Support Incidents
 
